@@ -4,6 +4,12 @@ I’m a high school senior committed to the University of Rochester, interested 
 
 Always glad to connect with students, educators and mentors working in AI, biology or chemistry.
 
+## Agent skills
+
+I build free skills for AI coding agents, mainly for people making Roblox games and automated video channels.
+
+**[See all my skills →](https://github.com/Relisheddd/agent-skills)**
+
 ## Selected projects
 
 ### 🛡️ Scam Call Arcade — [Play the demo](https://relisheddd.github.io/scam-call-arcade/) · [Source](https://github.com/Relisheddd/scam-call-arcade)
@@ -11,9 +17,6 @@ A mobile-first browser game that helps older adults practice recognizing scam ca
 
 ### 🧬 Drosophila F2 Simulation — [Notebook](https://github.com/Relisheddd/Drosophila-Melanogaster-F2-Cross-Simulation)
 A Python/Jupyter classroom project comparing simulated F2 phenotype patterns under X-linked and autosomal recessive inheritance assumptions. Includes the model assumptions and limitations so the results aren’t mistaken for experimental proof.
-
-### 📊 Roblox Analytics Skill — [Repository](https://github.com/Relisheddd/roblox-analytics-instrumentation)
-A free skill for Claude Code that adds analytics to a Roblox game and checks existing tracking code for mistakes. Tested with mocks and a sample project, not yet inside live Roblox.
 
 ## Tools I use
 
