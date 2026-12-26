@@ -1,8 +1,8 @@
 # Hi, I’m Ben 👋
 
-I’m a high-school student interested in computational biology, genetics, and building approachable tools that make ideas easier to explore. I like projects that connect a model on screen to something tangible—whether that’s simulating inheritance, wiring a sensor, or turning scam-awareness lessons into a small game.
+I’m a high school senior committed to the University of Rochester, interested in AI, biology and chemistry. I like building approachable tools that make ideas easier to explore, whether that’s simulating inheritance, helping an AI agent do a job properly, or turning scam-awareness lessons into a game.
 
-I’m based in Maryland and always glad to connect with students, educators, and mentors working in biology, science communication, or hands-on software projects.
+Always glad to connect with students, educators and mentors working in AI, biology or chemistry.
 
 ## Selected projects
 
@@ -12,8 +12,8 @@ A mobile-first browser game that helps older adults practice recognizing scam ca
 ### 🧬 Drosophila F2 Simulation — [Notebook](https://github.com/Relisheddd/Drosophila-Melanogaster-F2-Cross-Simulation)
 A Python/Jupyter classroom project comparing simulated F2 phenotype patterns under X-linked and autosomal recessive inheritance assumptions. Includes the model assumptions and limitations so the results aren’t mistaken for experimental proof.
 
-### 🌡️ Arduino Starter Builds — [Repository](https://github.com/Relisheddd/simple-arduino-ide-projects)
-Two Arduino Mega breadboard experiments: a DHT11 temperature/humidity display and a simple LCD countdown with buzzer. Includes wiring notes and clearly calls out what hasn’t been re-tested.
+### 📊 Roblox Analytics Skill — [Repository](https://github.com/Relisheddd/roblox-analytics-instrumentation)
+A free skill for Claude Code that adds analytics to a Roblox game and checks existing tracking code for mistakes. Tested with mocks and a sample project, not yet inside live Roblox.
 
 ## Tools I use
 
@@ -21,4 +21,4 @@ Two Arduino Mega breadboard experiments: a DHT11 temperature/humidity display an
 
 ## Connect
 
-If you’re working on accessible science education, computational biology, or beginner-friendly hardware projects, I’d be happy to connect here on GitHub. The best way to reach me is through a public issue or discussion on the relevant project—please don’t post personal or sensitive information.
+If you’re working on AI, computational biology or accessible science education, I’d be happy to connect here on GitHub. The best way to reach me is through a public issue or discussion on the relevant project—please don’t post personal or sensitive information.
