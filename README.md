@@ -6,7 +6,7 @@ Always glad to connect with students, educators and mentors working in AI, biolo
 
 ## Agent skills
 
-I build free skills for AI coding agents, mainly for people making Roblox games and automated video channels.
+I build free skills for AI coding agents.
 
 **[See all my skills →](https://github.com/Relisheddd/agent-skills)**
 
