@@ -24,4 +24,4 @@ A Python/Jupyter classroom project comparing simulated F2 phenotype patterns und
 
 ## Connect
 
-If you’re working on AI, computational biology or accessible science education, I’d be happy to connect here on GitHub. The best way to reach me is through a public issue or discussion on the relevant project—please don’t post personal or sensitive information.
+If you’re working on AI, or computational biology, I’d be happy to connect here on GitHub.
